@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "hello-app-chart.fullname" . }}
+spec:
+  type: {{ .Values.service.type }}
+  selector:
+    app: {{ include "hello-app-chart.name" . }}
+  ports:
+    - port: {{ .Values.service.port }}
+      targetPort: 8080
+

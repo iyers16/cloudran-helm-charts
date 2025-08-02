@@ -1,0 +1,6 @@
+apiVersion: v2
+name: hello-app
+description: Minimal Helm chart for hello-app
+version: 0.1.0
+appVersion: "2.0"
+
